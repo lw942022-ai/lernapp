@@ -1,0 +1,55 @@
+ANMELDUNG (neue Version)
+Start.html öffnen. Beim ersten Start ein lokales Konto erstellen (Benutzername und mindestens 8 Zeichen Passwort). Bestehende lokale Profile können bei der Registrierung übernommen werden, sofern der Browser sie am gleichen Speicherort noch findet. Nach jedem Neuladen ist eine Anmeldung erforderlich. Über Profil > Abmelden kann das Konto gewechselt werden. Konten sind nur lokal in diesem Browser gespeichert; sie sind keine sicheren Online-Konten und nicht geräteübergreifend. Keine Passwortwiederherstellung. Premium, Darstellung und Erinnerungen bleiben geräteweite Einstellungen. Konto-Backups enthalten nur den eigenen Lernstand ohne Passwort. Alte Backups importieren den darin aktiven Lernstand. Vorherigen Ordner als Sicherung behalten.
+
+LernApp – Separate Fachansicht
+
+ZIP entpacken und Start.html öffnen. Videos müssen im Ordner Videos bleiben.
+Startseite: Fach auswählen. Es öffnet sich eine eigene Vollbild-Ansicht innerhalb der App, ohne Seitenleiste. Über „← Fächer“ zurückkehren. Die aktuelle Einheit ist vorausgewählt. Jedes Fach hat 100 Einheiten mit je 20 Lektionen und 10 Aufgaben pro Lektion. Der Fortschritt wird lokal gespeichert. Der Fortschritt der 20.000-Version bleibt bei gleichem Speicherpfad und Browser erhalten.
+Die Aufgaben entstehen aus Grundfragen, fachlichen Rechenvorlagen, Übersetzungsvorlagen und wiederholten Fallbeispielen; es sind keine 320.000 individuell geschriebenen Lerninhalte.
+
+LernApp auf dem Mac starten
+
+1. Doppelklicke auf die ZIP-Datei, um sie zu entpacken.
+2. Öffne den Ordner LernApp-Laptop und doppelklicke auf Start.html.
+3. Wähle ein Fach. Am Ende des Pfads findest du „Erklärung & Lernvideo“.
+
+Start.html und der Ordner Videos gehören zusammen.
+Alle Videos funktionieren offline.
+
+Premium-Eigenwerbung
+- Im Free-Modus erscheint nach 10 Minuten aktiver App-Zeit ein animierter 18-Sekunden-Spot, sobald kein Lernfenster geöffnet ist.
+- Zum sofortigen Testen: Profil > Premium-Spot ansehen (18 s).
+- Danach kannst du Weiterlernen oder Premium ansehen wählen.
+- Premium bleibt in dieser Laptop-Version kostenlos simuliert und werbefrei.
+- Der Spot funktioniert offline und ohne Ton.
+- Bei einer Aktualisierung kannst du nur Start.html im bisherigen App-Ordner ersetzen. Behalte den bisherigen Pfad und Browser für den lokalen Lernstand bei; sichere den Fortschritt vorher über Profil > Fortschritt exportieren.
+
+
+
+
+Lernvideo-Update: Jede Lektion öffnet zuerst einen offline erzeugten animierten Erklärclip mit zwei Beispielen. Abspielen, Pause, Zeitleiste und optionale Geräte-Sprachausgabe. Die 32.000 Clips werden aus den vorhandenen Lernaufgaben erzeugt; es handelt sich nicht um 32.000 separate MP4-Dateien. Die ursprünglichen 16 MP4-Videos bleiben erhalten.
+
+Stimmen-Update: Lernclips nutzen beim Abspielen die normale deutsche Systemstimme. Ton lässt sich über das Lautsprecher-Symbol ausschalten. Formeln werden für die Sprachausgabe in deutsche Rechenwörter umgesetzt. Die Stimme hängt von den auf dem Gerät verfügbaren Systemstimmen ab.
+
+
+
+Hausaufgabenhelfer – Direkthilfe: Start.html öffnen und im Menü Hausaufgaben auswählen. Frage eintippen und Erklären drücken. Die Antwort erscheint in der App. Tipp zeigt einen Hinweis, Vorlesen nutzt die Systemstimme, Neuer Chat löscht den Chatverlauf. Der Helfer arbeitet offline mit Rechenregeln und vorhandenem Lernstoff, nicht mit einer frei antwortenden KI. Unbekannte Aufgaben werden nicht geraten. Kein API-Schlüssel, kein Terminal, keine externe Chat-Seite.
+
+Umzug aus der KI-Version: In der alten App unter Profil > Vollständiges Backup speichern. In der neuen App unter Profil > Backup importieren auswählen. Der Import ersetzt den aktuellen Lernstand.
+
+
+PREMIUM-PROBEABO (neuer Stand, ersetzt frühere Premium-Hinweise):
+Im Profil auf „7 Tage kostenlos testen“ klicken und den Start bestätigen. Ab Aktivierung 7 × 24 Stunden Premium pro lokalem Konto. Danach automatisch Free; keine Abbuchung. Die angezeigten Preise sind geplant und nicht buchbar. Frühere simulierte Premium-Freischaltungen werden nicht übernommen. Die lokale Testphase ist nicht gegen Manipulation oder Löschen von Browserdaten abgesichert.
+
+
+PREMIUM-KOMPLETT: Im Profil 7 Tage gratis aktivieren. Free: 20.000 Aufgaben pro Fach, ohne Fehlerlimit. Premium: 40.000 Aufgaben pro Fach, keine Werbung, doppelte XP inklusive Serienbonus. Im Fach „Premium-Training“: Zusatzübungen (10 Fragen) und Probeprüfung (20 Fragen) mit Themenwahl oder automatischer Auswahl nach Antwortstatistik. Zusatztraining nutzt den bestehenden Aufgabengenerator und zählt nicht zum regulären Pfad. Unter Belohnungen: erweiterte Statistik ab diesem Update. Die Daten bleiben lokal, keine bezahlten Abos.
+
+
+Übersicht: Premium-Vorteile im Profil öffnen. Preise, Lernziele, Einstellungen und Detailstatistiken sind aufklappbar. Probeabo ohne Zahlung.
+
+
+NEU: Premium-Prüfungstraining im Hausaufgabenchat. Heftfotos, PDFs oder Textdateien hinzufügen, erkannten Text prüfen, Test vorbereiten. Fotos/PDFs benötigen Internet zum Laden der Bibliotheken; Texterkennung im Browser, keine Chat-KI. Handschrift und Formeln können fehlerhaft erkannt werden. Text kann offline eingefügt werden. Testentwürfe bleiben nur bis zum Schließen/Neuladen der App verfügbar.
+
+
+KLASSENSTUFEN
+Unter Lernen zuerst Klasse 1 bis 13 auswählen. Jedes Fach hat je Klasse einen eigenen Lernpfad. Die Zuordnung ist eine allgemeine Orientierung, kein amtlicher Lehrplan. Die Gesamtzahl der Aufgabenplätze pro Fach bleibt bei 20.000 (Free) bzw. 40.000 (Premium); sie sind auf die angebotenen Klassen verteilt. Die früheren erledigten Lektionsplätze werden angerechnet. Oberstufeninhalte enthalten auch Wiederholungen.

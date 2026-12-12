@@ -1,0 +1,23 @@
+LernApp – Online-Gruppen (keine WLAN-Beschränkung)
+
+WICHTIG: Diese ZIP enthält den App-Code UND einen vorbereiteten Gruppenserver. Sie stellt noch keine öffentliche Internetadresse bereit. Einmalig muss der Betreiber einen Hostingdienst mit Python 3.10+ oder Docker, öffentlichem HTTPS und dauerhaftem Speicher einrichten. Nicht einfach den heimischen Router öffnen. Für öffentliche Nutzung durch Kinder sind zusätzliche Datenschutz-, Sicherheits-, Moderations- und Betriebsprüfungen notwendig. Keine echten Schulnamen oder persönlichen Daten als Benutzernamen verwenden.
+
+Einrichtung für den Betreiber:
+1. App-Ordner auf einem Hostingdienst bereitstellen, der Docker unterstützt, oder Python 3.10+ direkt starten (Startbefehl: python gruppen_server.py).
+2. HTTP-Port über PORT konfigurieren (Standard 8080). Der Hostingdienst muss eine öffentliche HTTPS-Adresse bereitstellen; TLS am vorgeschalteten Proxy terminieren. Für Datenbank einen dauerhaft eingebundenen Datenträger /data konfigurieren (LERNAPP_DB=/data/gruppen.sqlite3). Nur eine Serverinstanz betreiben. Datenbank regelmäßig sichern. Produktionsseitigen Rate-Limiter am Proxy einrichten.
+3. Die HTTPS-Adresse an die Freunde schicken. Alle öffnen dieselbe App-Adresse. Kein zusätzliches Programm auf ihren Geräten nötig.
+4. Jede Person meldet sich lokal wie bisher an, dann im Gruppen-Menü > Online spielen einmal ein Online-Konto registrieren/anmelden. Der Gruppenbesitzer erstellt eine Online-Gruppe und teilt den 16-stelligen Gruppencode privat. Freunde gehen auf Mit Code beitreten und geben ihn ein.
+5. Unter Online spielen die Gruppe auswählen. Quiz-Duell, Lernrennen oder 60-Sekunden-Challenge wählen, Fach/Fächermix und Klasse (1–13) einstellen. Bei Duell und Rennen auch Aufgabenzahl und Zeitdruck festlegen. Andere Mitglieder sehen die Lobby automatisch; sie klicken Mitspielen und Bereit. Ab zwei bereiten Teilnehmern startet der Gastgeber den gemeinsamen Countdown. Kein separater Spielcode.
+
+Spielregeln:
+- Quiz-Duell: synchronisierte Runden, 100 Punkte für richtig, bis zu 50 Tempo-Bonuspunkte; die nächste Runde beginnt nach allen Antworten oder Ablauf der Zeit.
+- Lernrennen: Autos bewegen sich je richtiger Antwort vorwärts. Ziel ist eine festgelegte Zahl richtiger Antworten; bei ausgeschöpfter Aufgabenbank oder Zeitbudget gewinnt die höchste Zahl richtiger Antworten (Gleichstand möglich).
+- 60-Sekunden-Challenge: alle haben dieselben 60 Sekunden und die gleiche Aufgabenfolge; bei erschöpfter Aufgabenbank endet sie ggf. früher. Richtige Antworten zählen.
+- Alle drei Modi für Free und Premium, 2–8 Spieler. Fragen stammen aus dem vorhandenen Lernpfad. Bei kleinen Themenbanken kann die Zahl der Aufgaben reduziert sein. Schwierigkeit steuert den Zeitdruck und ist keine separate didaktische Niveauprüfung.
+- Server berechnet Spielpunkte und Online-XP; richtige Antwort +5 XP, Spielabschluss +20 XP, Platz 1/2/3 +50/30/15 XP (bei Gleichstand gleicher Platz). Kein Premium-Vorteil im Spiel. Online-XP sind unabhängig von lokalen XP. Keine echte Online-Premium-Abrechnung.
+- Automatische Abfragen aktualisieren die Lobby und den Spielstand ungefähr sekündlich. Nach einer kurzen Unterbrechung wird erneut abgefragt; nach dem Neuladen erneut online anmelden und laufendes Spiel wählen. Zeit läuft auf dem Server weiter.
+- Wissensbattle, Team-Battle, Escape Room und Lernturnier sind noch nicht umgesetzt.
+
+Lokale Lernprofile, Premium, Lernpfade und alte lokale Gruppen bleiben auf dem jeweiligen Gerät gespeichert. Sie werden nicht automatisch in die Online-Gruppen oder auf die neue Webadresse übertragen. Online-Gruppen, Spiel-Ergebnisse und Online-XP werden zentral gespeichert; Online-XP werden nicht mit lokalen XP verrechnet. Die übrigen Gruppenaktivitäten außerhalb des Online-Spielbereichs (z. B. Gruppenchat) bleiben lokal. Online-Konten sind getrennte Konten; derzeit keine Passwortwiederherstellung, keine Löschoberfläche und kein öffentlicher Betrieb eingerichtet. Vor Veröffentlichung weiter absichern.
+
+Lokaler technischer Test: python gruppen_server.py und http://localhost:8080 öffnen. Dies dient nur der Entwicklung. Für verschiedene Standorte ist die öffentliche HTTPS-Adresse erforderlich.
