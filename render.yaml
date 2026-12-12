@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: lernapp-multiplayer
+    runtime: docker
+    region: frankfurt
+    plan: 0.5c-512mb
+    numInstances: 1
+    healthCheckPath: /
+    autoDeployTrigger: "off"
+    envVars:
+      - key: LERNAPP_DB
+        value: /data/gruppen.sqlite3
+    disk:
+      name: gruppendaten
+      mountPath: /data
+      sizeGB: 1
